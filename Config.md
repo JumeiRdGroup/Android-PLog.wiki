@@ -33,7 +33,7 @@ PLog提供的单行最长字数功能可以解决上述问题，解决方案是�
 PLog提供的一个重要功能是`PLog#empty()`，该方法可用于任何位置打点，主要是观察程序的运行情况。与`GlobalTag`类似，该功能也无法禁用，但可以设置为任何字符串。考虑到不同使用者的习惯，该方法的输出Level可以被自行控制，默认为`DEBUG`。
 
 ## LogController
-使用该接口可以自定义控制哪些日志被打印。
+使用该接口可以自定义控制哪些日志被打印，详见[自定义Controller](https://github.com/Muyangmin/Android-PLog/wiki/LogController)。
 
 ## Logger
-使用该接口可以自定义日志的输出位置和方式，详见[Customize Logger](https://github.com/Muyangmin/Android-PLog/wiki/CustomizeLogger)。
+使用该接口可以自定义日志的输出位置和方式，详见[自定义Logger](https://github.com/Muyangmin/Android-PLog/wiki/CustomizeLogger)。
