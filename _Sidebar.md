@@ -1,4 +1,4 @@
-### [基本使用](https://github.com/Muyangmin/Android-PLog/wiki/Basic-Usage)
+### [基本使用](https://github.com/Muyangmin/Android-PLog/wiki/Home)
 
 ### 高级
 **[配置说明](https://github.com/Muyangmin/Android-PLog/wiki/Config)**  
