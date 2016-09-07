@@ -1,6 +1,6 @@
 1.Import via gradle:  
 ```Groovy
-    compile 'org.mym.plog:android-plog:1.2.0'
+    compile 'org.mym.plog:android-plog:1.3.0'
 ```
 2.Initialize PLog before any log**(Optional)**.
   Typical usage:
