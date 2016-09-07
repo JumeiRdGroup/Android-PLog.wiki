@@ -3,7 +3,7 @@
   **[配置说明](https://github.com/Muyangmin/Android-PLog/wiki/Config)**  
   **[使用TimingLogger](https://github.com/Muyangmin/Android-PLog/wiki/TimingLogger)**  
   **[自定义Logger](https://github.com/Muyangmin/Android-PLog/wiki/CustomizeLogger)**  
-### [English Wiki](https://github.com/Muyangmin/Android-PLog/wiki/en)
+### [English Wiki](https://github.com/Muyangmin/Android-PLog/wiki/PLog-Wiki)
 ### Tips & Tricks
   **[Tags](https://github.com/Muyangmin/Android-PLog/wiki/Tags)**  
   **[Formatting](https://github.com/Muyangmin/Android-PLog/wiki/Formatting)**
