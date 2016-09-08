@@ -9,7 +9,7 @@
 
 ### Tips & Tricks
   **[Tags](https://github.com/Muyangmin/Android-PLog/wiki/Tags)**  
-  **[Formatting](https://github.com/Muyangmin/Android-PLog/wiki/Formatting)**
-  **[StackOffset](https://github.com/Muyangmin/Android-PLog/wiki/StackOffset)
+  **[Formatting](https://github.com/Muyangmin/Android-PLog/wiki/Formatting)**  
+  **[StackOffset](https://github.com/Muyangmin/Android-PLog/wiki/StackOffset)**
 
 ### [English Wiki](https://github.com/Muyangmin/Android-PLog/wiki/PLog-Wiki)
