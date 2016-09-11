@@ -18,7 +18,7 @@ PLog提供`LogController`以方便控制日志的输出。
         
         @Override
         public boolean isLogEnabled(int level, String tag, String msg) {
-            return level >= Log.WARN;
+            return BuildConfig.DEBUG && level >= Log.WARN;
         }
 
         @Override
