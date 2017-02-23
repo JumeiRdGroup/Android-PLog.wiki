@@ -1,13 +1,13 @@
 ### [基本使用](https://github.com/Muyangmin/Android-PLog/wiki/Home)
 
 ### 高级
-**[依赖列表](https://github.com/Muyangmin/Android-PLog/wiki/Dependencies)**
+**[依赖列表](https://github.com/Muyangmin/Android-PLog/wiki/Dependencies)**  
 **[设置说明](https://github.com/Muyangmin/Android-PLog/wiki/Config)**  
 **[自定义Printer](https://github.com/Muyangmin/Android-PLog/wiki/DefinePrinter)**  
 **[使用TimingLogger](https://github.com/Muyangmin/Android-PLog/wiki/TimingLogger)**  
 
 ### 相关文章
-[我为什么使用PLog](https://github.com/Muyangmin/Android-PLog/wiki/WhyUsePLog)
+**[我为什么使用PLog](https://github.com/Muyangmin/Android-PLog/wiki/WhyUsePLog)**
 
 ### Tips & Tricks
   **[Tags](https://github.com/Muyangmin/Android-PLog/wiki/Tags)**  

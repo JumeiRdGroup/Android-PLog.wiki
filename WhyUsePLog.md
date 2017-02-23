@@ -9,7 +9,7 @@
 #### 乱入进程的log
 即使在Logcat中选择了只看当前进程，也会有各种奇怪的日志分散注意力，比如下面这种：
 
-![对，我想说的就是你，那个做ROM的同学](/captures/redundant-logs.png)
+![对，我想说的就是你，那个做ROM的同学](https://cloud.githubusercontent.com/assets/8530661/23256423/5ffaa564-f9fa-11e6-95f6-7a5e18d16d5e.png)
 > 注意，这里的截图仅仅是为了举例说明问题，并不是针对某个ROM。实际上大部分ROM都有各种各样的日志没在release的时候去掉。
 
 #### 总也打不完的Tag
@@ -20,11 +20,11 @@ public class BaseActivity extends Activity {
     protected final String LOG_TAG = getClass().getSimpleName();
 }
 ```
-后来，在Fragment里也常常需要打日志，于是又在`BaseFragment`里再加一个一模一样的代码。
+后来，在Fragment里也常常需要打日志，于是又在`BaseFragment`里再加一个一模一样的代码。  
 问题来了，我还可能在工具类、自定义View类和网络接口回调里打日志呢？总不能再搞个基类吧？
 
 #### 长度和格式限制
-如果我们希望打印网络返回日志，而又没有做特殊处理的话，那么我们打印出来的日志很有可能被截断，因为Logcat一行**最长只有4000个字符，超出的字符会被截断**。并且，当你看着超过2K个字符的JSON串挤在一行的时候，你的眼睛还好吗？
+如果我们希望打印网络返回日志，而又没有做特殊处理的话，那么我们打印出来的日志很有可能被截断，因为Logcat一行**最长只有4000个字符，超出的字符会被截断**。当你看着成百上千字符的JSON串挤在一行的时候，你的眼睛还好吗？
 
 ![](https://ws4.sinaimg.cn/small/6af89bc8gw1f8pdvb9zuqj208u07qjro.jpg)
 
@@ -67,7 +67,7 @@ OK，标准定义好了，来看看比较结果（部分选项可能存在主观
 
 **按惯例，当现成的轮子不符合实际需求的时候，就该造新的轮子了。**
 
-## PLog--让打日志更轻松！
+## PLog——让打日志更轻松！
 ### 自动Tag和空消息打印
 上回书说到打不完的Tag会很累人，那么最基本的自动Tag功能自然是少不掉的，不过这个是作为一个设置项，需要手动开启。
 ```Java
@@ -99,7 +99,8 @@ Tag是静态的（相对于应用本身），用于区分开发者自己的日�
 使用方法：
 ```Java
 //Init config using global tag
-PLog.init(PLogConfig.newBuilder().globalTag("MyApp").forceConcatGlobalTag(true).build());
+PLog.init(PLogConfig.newBuilder().globalTag("MyApp")
+        .forceConcatGlobalTag(true).build());
 
 PLog.d("test");     //sample output:   D/MyApp: test
 
@@ -182,7 +183,7 @@ printer.setStyle(borderStyle);
 
 *有点头疼了吧？*
 #### 假如需要同时打印日志到控制台和文件，同时在文件中不出现INFO级别以下的日志……
-![zhixi.jpg]
+![](https://ws3.sinaimg.cn/small/6af89bc8gw1f8pbxph4ryj207f05kjrg.jpg)
 
 PLog中引入了拦截器（`interceptor`）的概念，分为全局拦截器和通道拦截器，可以很容易地解决上述问题。
 ```Java
