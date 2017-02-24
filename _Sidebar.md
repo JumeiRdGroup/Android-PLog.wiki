@@ -6,6 +6,8 @@
 **[自定义Printer](https://github.com/Muyangmin/Android-PLog/wiki/DefinePrinter)**  
 **[使用TimingLogger](https://github.com/Muyangmin/Android-PLog/wiki/TimingLogger)**  
 
+**[从1.x版本迁移到2.x](https://github.com/Muyangmin/Android-PLog/wiki/Migrating)**
+
 ### 相关文章
 **[我为什么使用PLog](https://github.com/Muyangmin/Android-PLog/wiki/WhyUsePLog)**
 
