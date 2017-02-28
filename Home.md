@@ -23,6 +23,8 @@ Since you may need to intercept or redirect logs, in PLog 2.x version, we recomm
 ```Java
 //all logs will be automatically disabled on release version
 PLog.prepare(new DebugPrinter(BuildConfig.DEBUG));
+//NOTE: Make sure BuildConfig class is belong to your own app package, not in any library!
+// If you do not want it to intercept any logs, you can just pass a `true` into the constructor.
 ```
 
 > Don't worry, if you forgot this, your app won't crash. You will just receive a WARNING message on the runtime, then all logs will be print to logcat only.
