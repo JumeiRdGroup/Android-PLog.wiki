@@ -1,10 +1,11 @@
 # Welcome to the Android-PLog wiki!
 
-Please click links from the right side bar to read what you are interested in.
+Please click links from the right side bar to read what you are interested in.  
+**If you found any wiki error(e.g. dependency error, api missing, etc), please feel free to pick an issue to me!**
 
 ## Steps to use PLog
 #### 1.Import via gradle
-currently the latest version is [ ![Download](https://api.bintray.com/packages/muyangmin/org.mym/Android-PLog/images/download.svg) ](https://bintray.com/muyangmin/org.mym/Android-PLog/_latestVersion)
+Currently the latest version is [ ![Download](https://api.bintray.com/packages/muyangmin/org.mym/Android-PLog/images/download.svg) ](https://bintray.com/muyangmin/org.mym/Android-PLog/_latestVersion)
 ```Groovy
     compile 'org.mym.plog:plog-core:${latestVersion}'
 
@@ -13,6 +14,8 @@ currently the latest version is [ ![Download](https://api.bintray.com/packages/m
     //please import using following dependency:
     //compile 'org.mym.plog:android-plog:1.7.0'
 ```
+> Note: This is jcenter dependency grammar; if you use GitPack only, please check [here](https://jitpack.io/#Muyangmin/Android-PLog) to get it.
+
 For dependencies of other modules, please click [here](https://github.com/Muyangmin/Android-PLog/wiki/Dependencies).
 
 #### 2.Prepare printers (Recommended)
@@ -45,6 +48,6 @@ PLog.e("This is an error log.");
 
 //Advanced usage
 PLog.level(Log.DEBUG).tag("Scenario").category("RESULT")
-    .message("You win!").execute();
+    .msg("You win!").execute();
 ```
 For more sample codes please see `app` module on this repository.
