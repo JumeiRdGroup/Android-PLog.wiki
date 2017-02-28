@@ -9,7 +9,8 @@ currently the latest version is [ ![Download](https://api.bintray.com/packages/m
     compile 'org.mym.plog:plog-core:${latestVersion}'
 
     //IMPORTANT TIPS: the artifactId for 1.x version is `android-plog`. 
-    //So if you want to use 1.x version(NOT RECOMMENDED), please import using following dependency:
+    //So if you want to use 1.x version(NOT RECOMMENDED), 
+    //please import using following dependency:
     //compile 'org.mym.plog:android-plog:1.7.0'
 ```
 For dependencies of other modules, please click [here](https://github.com/Muyangmin/Android-PLog/wiki/Dependencies).
